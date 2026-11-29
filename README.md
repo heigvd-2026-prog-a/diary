@@ -30,7 +30,7 @@
   - [ ] Nombres réels (virgule flottante)
   - [ ] Caractères
     - [ ] Table ASCII
-  - [ ] Chaînes de caractères
+  - [x] Chaînes de caractères
   - [ ] Booléens
 - [ ] Interaction utilisateur en mode console
   - [ ] Entrée standard
@@ -61,7 +61,7 @@
 - [ ] Types de données composées
   - [ ] Structures
   - [ ] Unions
-  - [ ] Tableaux
+  - [x] Tableaux
   - [ ] Énumérations
 - [ ] Bibliothèques standard
   - [ ] `<math.h>`

@@ -7,6 +7,7 @@
  * 12 -> 6 -> 3 -> 10 -> 5 -> 16 -> 8 -> 4 -> 2 -> 1 (9 steps)\n
  */
 #include <stdio.h>
+#include <stdlib.h>
 
 int next_term(int term) {
     return term % 2 == 0 ? term / 2 : term * 3 + 1;
