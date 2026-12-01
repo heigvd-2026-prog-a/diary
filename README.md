@@ -2,62 +2,62 @@
 
 ## Plan de cours
 
-- [ ] Numération
+- [x] Numération
   - [x] Bases (décimal, hexadécimal, octal, binaire)
-  - [ ] Conversion de bases
+  - [x] Conversion de bases
   - [x] Complément à un
   - [x] Complément à deux
-  - [ ] Arithmétique binaire (et, ou, ou exclusif, négation)
+  - [x] Arithmétique binaire (et, ou, ou exclusif, négation)
 - [ ] Processus de développement
   - [ ] Outils
-    - [ ] Environnement intégré (IDE)
+    - [x] Environnement intégré (IDE)
     - [x] Compilateur (*compiler*)
     - [x] Chaîne de développement (*toolchain*)
   - [ ] Cycle de développement
   - [ ] Cycle de compilation
   - [x] Installation d'un environnement de développement
-  - [ ] Programmes et processus
+  - [x] Programmes et processus
 - [ ] Généralités du langage C
-  - [ ] Séquences
-  - [ ] Embranchements (`if`, `switch`)
-  - [ ] Boucles (`while`, `do..while`, `for`)
+  - [x] Séquences
+  - [x] Embranchements (`if`, `switch`)
+  - [x] Boucles (`while`, `do..while`, `for`)
   - [ ] Sauts (`break`, `continue`, `return`, `goto`)
 - [ ] Types de données
-  - [ ] Typage
-  - [ ] Stockage des données en mémoire
+  - [x] Typage
+  - [x] Stockage des données en mémoire
   - [x] Entiers naturels
   - [x] Entiers relatifs
-  - [ ] Nombres réels (virgule flottante)
-  - [ ] Caractères
-    - [ ] Table ASCII
+  - [x] Nombres réels (virgule flottante)
+  - [x] Caractères
+    - [x] Table ASCII
   - [x] Chaînes de caractères
   - [ ] Booléens
 - [ ] Interaction utilisateur en mode console
   - [ ] Entrée standard
-  - [ ] Sortie standard
+  - [x] Sortie standard
   - [ ] Sortie d'erreur standard
-  - [ ] Questions/réponses avec `printf` et `scanf`
-  - [ ] Formater un résultat sous forme tabulée et lisible
+  - [x] Questions/réponses avec `printf` et `scanf`
+  - [x] Formater un résultat sous forme tabulée et lisible
   - [ ] Menu (choix multiples)
 - [ ] Opérateurs
-  - [ ] Opérateurs du langage C
-  - [ ] Priorité des opérateurs
-  - [ ] Expressions
+  - [x] Opérateurs du langage C
+  - [x] Priorité des opérateurs
+  - [x] Expressions
   - [ ] Promotion et promotion implicite
 - [ ] Conception
   - [ ] Choix des structures de contrôle adaptées à des problèmes
   - [ ] Algorithmes simples (min, max, moyenne, …)
-  - [ ] Manipulation de chaînes
+  - [x] Manipulation de chaînes
   - [ ] Manipulation de tableaux
   - [ ] Manipulation de bits
 - [ ] Algorithmie
   - [ ] Complexité d'un algorithme
   - [ ] Exemples d'algorithmes
   - [ ] Algorithmes de tri (tri à bulles)
-- [ ] Fonctions
-  - [ ] Passage par valeur et par adresse
-  - [ ] Utilisation de la valeur de retour
-  - [ ] Prototypes de fonctions
+- [x] Fonctions
+  - [x] Passage par valeur et par adresse
+  - [x] Utilisation de la valeur de retour
+  - [x] Prototypes de fonctions
 - [ ] Types de données composées
   - [ ] Structures
   - [ ] Unions
@@ -67,25 +67,25 @@
   - [ ] `<math.h>`
     - [ ] Fonctions trigonométriques
     - [ ] Exponentielle
-    - [ ] Logarithme
+    - [x] Logarithme
   - [ ] `<string.h>`
     - [ ] Comparaison de chaînes de caractères
     - [ ] Concaténation de chaînes de caractères
     - [ ] Copie de chaînes de caractères
-    - [ ] Longueur d'une chaîne de caractères
+    - [x] Longueur d'une chaîne de caractères
     - [ ] Recherche d'une sous-chaîne dans une chaîne de caractères
   - [ ] `<stdio.h>`
     - [x] `printf`
-    - [ ] `scanf`
-    - [ ] `putchar`
-    - [ ] `getchar`
-    - [ ] `puts`
+    - [x] `scanf`
+    - [x] `putchar`
+    - [x] `getchar`
+    - [x] `puts`
     - [ ] `gets`
 - [ ] Structure du code
   - [ ] Corriger les erreurs de syntaxe
   - [ ] Corriger les erreurs sémantiques
-  - [ ] Indentation du code
-  - [ ] Commentaires
+  - [x] Indentation du code
+  - [x] Commentaires
 
 ## Liens utiles
 
