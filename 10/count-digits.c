@@ -1,7 +1,6 @@
 #include <stdio.h>
 #include <ctype.h>
 
-
 int main() {
     char s[] = "1 chien bleu aime manger 3 biscuits violets et 5 poissons";
 

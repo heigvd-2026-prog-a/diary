@@ -9,15 +9,15 @@ int main() {
 
     int table[N][N];
     // Remplir le tableau
-    for (int x = 0; x < N; x++) {
-        for (int y = 0; y < N; y++) {
-            table[x][y] = (x+1) * (y+1);
+    for (int y = 0; y < N; y++) {
+        for (int x = 0; x < N; x++) {
+            table[y][x] = (x+1) * (y+1);
         }
     }
     // Affiche les valeurs
-    for (int x = 0; x < N; x++) {
-        for (int y = 0; y < N; y++) {
-            printf("%4d ", table[x][y]);
+    for (int y = 0; y < N; y++) {
+        for (int x = 0; x < N; x++) {
+            printf("%4d ", table[y][x]);
         }
         puts("");
     }
