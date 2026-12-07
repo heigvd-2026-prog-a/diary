@@ -3,6 +3,7 @@
 - [x] Tableaux multidimensionnels
 - [x] Exercice 1 : table de multiplication
 - [x] Exercice 2 : carré magique
+- [x] Exercice 3 : crible d'Eratosthène
 
 ## Tableaux multidimensionnels
 
