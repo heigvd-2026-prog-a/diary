@@ -68,12 +68,12 @@
     - [ ] Fonctions trigonométriques
     - [ ] Exponentielle
     - [x] Logarithme
-  - [ ] `<string.h>`
-    - [ ] Comparaison de chaînes de caractères
-    - [ ] Concaténation de chaînes de caractères
-    - [ ] Copie de chaînes de caractères
+  - [x] `<string.h>`
+    - [x] Comparaison de chaînes de caractères
+    - [x] Concaténation de chaînes de caractères
+    - [x] Copie de chaînes de caractères
     - [x] Longueur d'une chaîne de caractères
-    - [ ] Recherche d'une sous-chaîne dans une chaîne de caractères
+    - [x] Recherche d'une sous-chaîne dans une chaîne de caractères
   - [ ] `<stdio.h>`
     - [x] `printf`
     - [x] `scanf`

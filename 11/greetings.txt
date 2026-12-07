@@ -1,0 +1,1 @@
+printf("Ce message vient de greetings.txt\n");
