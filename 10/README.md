@@ -1,5 +1,9 @@
 # Semaine 10/16
 
+- [x] Tableaux multidimensionnels
+- [x] Exercice 1 : table de multiplication
+- [x] Exercice 2 : carré magique
+
 ## Tableaux multidimensionnels
 
 ### Rappel : un tableau, c'est une suite de cases identiques
@@ -224,3 +228,16 @@ Démarche conseillée :
 5. Si aucun test n'a échoué, retourner `true`.
 
 Pour aller plus loin : vérifiez aussi que chaque nombre de 1 à $N^2$ apparaît exactement une fois.
+
+## Exercice 3 : crible d'Eratosthène
+
+Le **crible d'Eratosthène** est un algorithme pour trouver tous les nombres premiers inférieurs ou égaux à un entier $N$. Il fonctionne ainsi :
+
+1. On crée un tableau de booléens `is_prime[0..N]` initialisé à `true`, sauf pour les indices 0 et 1 qui sont `false`.
+2. On parcourt les entiers `p` de 2 à $\sqrt{N}$ :
+   - Si `is_prime[p]` est `true`, alors `p` est premier. On marque tous ses multiples comme non premiers : pour chaque entier `k` tel que $p^2 \leq k \leq N$, on met `is_prime[k] = false`.
+   - Si `is_prime[p]` est `false`, on passe à l'entier suivant.
+3. Les entiers restants dans le tableau `is_prime` sont des nombres premiers.
+4. On peut ensuite afficher tous les indices `i` tels que `is_prime[i]` est `true`.
+
+La solution est disponible dans [crible.c](crible.c).
