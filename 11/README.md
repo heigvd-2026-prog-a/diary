@@ -1,7 +1,8 @@
 # Semaine 11/16
 
-- [ ] Booleen
-- [ ] Opérations sur les chaînes de caractères
+- [ ] Préprocesseur
+- [x] Booleen
+- [x] Opérations sur les chaînes de caractères
 
 ## `<string.h>`
 
@@ -21,3 +22,29 @@ De plus, il existe des fonctions pour manipuler la mémoire :
 
 - `memset` : remplit une zone mémoire avec un octet spécifié.
 - `memcpy` : copie une zone mémoire dans une autre.
+  
+### strstr
+
+La fonction `strstr` est utilisée pour rechercher la première occurrence d'une sous-chaîne dans une chaîne de caractères. Elle retourne un pointeur vers le début de la sous-chaîne trouvée, ou `NULL` si la sous-chaîne n'est pas trouvée.
+
+Son prototype est le suivant :
+
+```c
+char *strstr(const char *haystack, const char *needle);
+```
+
+Haystack veut dire "meule de foin" et représente la chaîne dans laquelle on recherche, tandis que needle signifie "aiguille" et représente la sous-chaîne que l'on cherche.
+
+```c
+int main() {
+    const char *str = "Bonjour le monde";
+    const char *sub = "le";
+    
+    char *result = strstr(str, sub);
+    
+    if (result != NULL)
+        printf("Sous-chaîne trouvée : %s\n", result);
+    else
+        printf("Sous-chaîne non trouvée.\n");
+}
+```

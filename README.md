@@ -22,7 +22,7 @@
   - [x] Embranchements (`if`, `switch`)
   - [x] Boucles (`while`, `do..while`, `for`)
   - [ ] Sauts (`break`, `continue`, `return`, `goto`)
-- [ ] Types de données
+- [x] Types de données
   - [x] Typage
   - [x] Stockage des données en mémoire
   - [x] Entiers naturels
@@ -31,7 +31,7 @@
   - [x] Caractères
     - [x] Table ASCII
   - [x] Chaînes de caractères
-  - [ ] Booléens
+  - [x] Booléens
 - [ ] Interaction utilisateur en mode console
   - [ ] Entrée standard
   - [x] Sortie standard
