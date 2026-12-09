@@ -57,6 +57,8 @@ int main() {
         char needle[] = "trop";
 
         char *p = strstr(haystack, needle);
+        printf("Adresse de haystack : %p\n", (void *)haystack);
+        printf("Adresse de p        : %p\n", (void *)p);
         if (p != NULL) {
             printf("Trouvé : \"%s\"\n", p);
             printf("Position : %td\n", p - haystack);
